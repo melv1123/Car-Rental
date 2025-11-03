@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Car Rental</string>
+    
+    <!-- Login Activity -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="login_button">Sign In</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="register_link">Sign Up</string>
+    <string name="no_account">Don\'t have an account?</string>
+    
+    <!-- Registration Activity -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join us today</string>
+    <string name="register_button">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    
+    <!-- Forgot Password Activity -->
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_subtitle">Don\'t worry, it happens to the best of us</string>
+    <string name="reset_password_button">Send Reset Link</string>
+    <string name="remember_password">Remember your password?</string>
+    
+    <!-- Main Activity -->
+    <string name="welcome_message">Welcome!</string>
+    <string name="browse_cars">Browse Cars</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="profile_settings">Profile Settings</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Common -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    
+    <!-- Messages -->
+    <string name="login_successful">Login successful!</string>
+    <string name="registration_successful">Registration successful!</string>
+    <string name="logout_successful">Logged out successfully!</string>
+    <string name="password_reset_sent">Password reset email sent successfully!</string>
+    <string name="check_email">Please check your email for further instructions.</string>
+    
+    <!-- Errors -->
+    <string name="login_failed">Login failed</string>
+    <string name="registration_failed">Registration failed</string>
+    <string name="reset_failed">Failed to send reset email</string>
+    <string name="enter_email">Please enter email</string>
+    <string name="enter_password">Please enter password</string>
+    <string name="enter_full_name">Please enter full name</string>
+    <string name="passwords_not_match">Passwords do not match</string>
+    <string name="password_too_short">Password should be at least 6 characters</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    
+    <!-- Coming Soon -->
+    <string name="profile_coming_soon">Profile feature coming soon!</string>
+    <string name="cars_coming_soon">Car rental feature coming soon!</string>
+    <string name="bookings_coming_soon">Bookings feature coming soon!</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>
