@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="Admin Dashboard"
+        android:icon="@drawable/ic_home" />
+
+    <item
+        android:id="@+id/nav_admin_panel"
+        android:title="Admin Panel"
+        android:icon="@drawable/ic_menu" />
+
+    <item
+        android:id="@+id/nav_user_mode"
+        android:title="Switch to User Mode"
+        android:icon="@drawable/ic_person" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Logout"
+        android:icon="@drawable/ic_logout" />
+
+</menu>
+
